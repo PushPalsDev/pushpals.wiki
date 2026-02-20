@@ -1,3 +1,5 @@
+# PushPals Wiki
+
 This wiki is written for two audiences:
 
 - New engineers who need a clear system mental model.
